@@ -21,4 +21,3 @@ Open `Victoria_Borja_updated.html` in any browser.
 
 [LinkedIn](https://www.linkedin.com/in/victoriaborjaa) · vicborjaarriaga@gmail.com
 
-© Victoria Borja. Photography © J. Kleist-Christensen, all rights reserved.
